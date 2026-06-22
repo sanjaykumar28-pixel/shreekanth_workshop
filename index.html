@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MITM Library</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f6f8;
+      color:#333;
+    }
+
+    .topbar{
+      background:#002b5c;
+      color:white;
+      padding:10px 50px;
+      display:flex;
+      justify-content:space-between;
+      font-size:14px;
+    }
+
+    header{
+      background:white;
+      padding:18px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .logo h1{
+      color:#003366;
+      font-size:28px;
+    }
+
+    .logo p{
+      color:#666;
+      font-size:14px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#003366;
+      margin-left:20px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:#f39c12;
+    }
+
+    .hero{
+      height:75vh;
+      background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+      url("college.jpg");
+      background-size:cover;
+      background-position:center;
+      color:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h2{
+      font-size:50px;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:22px;
+      margin-bottom:25px;
+    }
+
+    .hero a{
+      background:#f39c12;
+      color:white;
+      padding:12px 28px;
+      text-decoration:none;
+      border-radius:5px;
+      font-size:18px;
+    }
+
+    section{
+      padding:55px 70px;
+      text-align:center;
+    }
+
+    section h2{
+      color:#003366;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .about p{
+      max-width:900px;
+      margin:auto;
+      line-height:1.8;
+      font-size:17px;
+    }
+
+    .quick-access{
+      background:white;
+    }
+
+    .access-container{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+      margin-top:25px;
+    }
+
+    .access-card{
+      width:220px;
+      background:#003366;
+      color:white;
+      padding:25px;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .access-card:hover{
+      transform:translateY(-8px);
+      background:#002244;
+    }
+
+    .features{
+      background:#eef3f8;
+    }
+
+    .feature-container{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+      margin-top:25px;
+    }
+
+    .feature-card{
+      background:white;
+      width:280px;
+      padding:28px;
+      border-radius:10px;
+      box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .feature-card h3{
+      color:#003366;
+      margin-bottom:12px;
+    }
+
+    .hours{
+      background:white;
+    }
+
+    .hours-box{
+      max-width:600px;
+      margin:auto;
+      background:#003366;
+      color:white;
+      padding:30px;
+      border-radius:10px;
+      line-height:2;
+    }
+
+    footer{
+      background:#002b5c;
+      color:white;
+      text-align:center;
+      padding:25px;
+      line-height:1.8;
+    }
+
+    @media(max-width:768px){
+      .topbar, header{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+        padding:15px;
+      }
+
+      nav a{
+        display:inline-block;
+        margin:8px;
+      }
+
+      .hero h2{
+        font-size:34px;
+      }
+
+      section{
+        padding:40px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <p>Phone: +91 9916146363</p>
+    <p>Email: library@mitmysore.in</p>
+  </div>
+
+  <header>
+    <div class="logo">
+      <h1>MITM Library</h1>
+      <p>Library & Information Centre</p>
+    </div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#resources">Resources</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Welcome to techcentrix</h2>
+    <p>Knowledge, Research and Learning Support Centre</p>
+    <a href="#resources">Explore Resources</a>
+  </div>
+
+  <section class="about" id="about">
+    <h2>Library & Information Centre</h2>
+    <p>
+      The library supports students, faculty, technical staff and research scholars
+      by providing learning resources, digital access, reference services and a
+      peaceful academic environment.
+    </p>
+  </section>
+
+  <section class="quick-access" id="resources">
+    <h2>Quick Access</h2>
+
+    <div class="access-container">
+      <div class="access-card">
+        <h3>MITM OPAC</h3>
+        <p>Search books and library materials.</p>
+      </div>
+
+      <div class="access-card">
+        <h3>Remote Access</h3>
+        <p>Access digital resources online.</p>
+      </div>
+
+      <div class="access-card">
+        <h3>E-Resources</h3>
+        <p>E-books, journals and databases.</p>
+      </div>
+
+      <div class="access-card">
+        <h3>Question Bank</h3>
+        <p>Previous question papers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="services">
+    <h2>Library Features</h2>
+
+    <div class="feature-container">
+      <div class="feature-card">
+        <h3>Automated Library</h3>
+        <p>Library operations are managed using library management software.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Digital Library</h3>
+        <p>Computer and internet facilities are available for accessing resources.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Web OPAC</h3>
+        <p>Online catalogue helps users find books and materials easily.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hours">
+    <h2>Working Hours</h2>
+
+    <div class="hours-box">
+      <p>Monday to Friday: 9:00 AM to 7:00 PM</p>
+      <p>Even Saturdays: 9:00 AM to 7:00 PM</p>
+      <p>Circulation: 9:00 AM to 5:00 PM</p>
+      <p>Closed on Sundays and holidays</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h3>Contact Information</h3>
+    <p>Dr. Chandrashekar J, Chief Librarian</p>
+    <p>Library & Information Centre, Maharaja Institute of Technology Mysore</p>
+    <p>Belawadi, Srirangapatna Tq, Mandya Dist., Karnataka 571477</p>
+    <p>© 2026 MITM Library. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
